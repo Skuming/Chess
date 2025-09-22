@@ -1,0 +1,23 @@
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-content {
+  animation: marquee 15s linear infinite;
+}
+
+.grid__paper {
+  .paper {
+    background: url("./images/paperTexture.png") no-repeat;
+    background-size: cover;
+  }
+}
+
+.carousel {
+  scrollbar-width: none;
+}

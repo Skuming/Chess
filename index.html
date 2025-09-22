@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body
+    class="font-[Merriweather] animate__animated animate__fadeIn overflow-x-hidden"
+  >
+    <header
+      class="h-16 fixed top-0 lg:px-16 px-5 w-full flex items-center z-50 transition-all animate__animated animate__fadeInDown"
+    >
+      <a href="/">
+        <img src="./images/logo.svg" alt="" />
+      </a>
+    </header>
+    <section
+      class="h-[700px] bg-[#E9DED4] relative flex items-center w-full lg:px-0 px-5"
+    >
+      <img
+        src="./images/Group 18.png"
+        alt=""
+        class="absolute left-1/2 transform -translate-x-1/2 bottom-0 h-full z-[4] hidden lg:block animate__animated animate__fadeInRight"
+      />
+      <img
+        src="./images/texture.png"
+        alt=""
+        class="absolute bottom-0 h-full opacity-15 w-full hidden lg:block z-[5]"
+      />
+      <article
+        class="lg:w-[540px] flex flex-col justify-center lg:ml-15 gap-[40px] w-full z-10 animate__animated animate__fadeInLeft"
+      >
+        <div
+          class="lg:text-[60px] text-[38px] lg:w-full w-[100%] lg:block leading-none uppercase lg:text-left text-center"
+        >
+          <h1>Превратите уездный город</h1>
+          <h1 class="lg:text-center">в столицу земного шара</h1>
+        </div>
+        <p class="font-[Golos_Text] text-[18px] text-center w-full break-words">
+          Оплатите взнос на телеграммы для организации Международного
+          васюкинского турнира по шахматам
+        </p>
+        <div
+          class="btns flex items-center justify-center gap-4 font-[Golos_Text] h-[72px] w-full"
+        >
+          <button
+            class="bg-[#1F1F1F] text-white w-[263px] h-full rounded-[66px] lg:px-12 hover:bg-[#FBCE51] hover:text-[#1F1F1F] transition-all cursor-pointer"
+          >
+            <span>Поддержать шахматную мысль</span>
+          </button>
+          <button
+            class="border-[2px] text-[#1F1F1F] border-[#1F1F1F] h-full w-[263px] rounded-[66px] lg:px-12 hover:bg-[#1F1F1F] hover:text-[#fff] transition-all cursor-pointer"
+          >
+            <span>Подробнее о турнире</span>
+          </button>
+        </div>
+      </article>
+    </section>
+    <div
+      class="flex items-center bg-[#F54932] uppercase text-white overflow-hidden w-full p-3"
+    >
+      <div
+        class="marquee-content flex items-center text-[22px] gap-3 whitespace-nowrap"
+      >
+        <p>Дело помощи утопающим — дело рук самих утопающих!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Шахматы двигают вперёд не только культуру, но и экономику!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Лёд тронулся, господа присяжные заседатели!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Дело помощи утопающим — дело рук самих утопающих!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Шахматы двигают вперёд не только культуру, но и экономику!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Лёд тронулся, господа присяжные заседатели!</p>
+      </div>
+    </div>
+
+    <main class="lg:px-16 p-5 w-full">
+      <section
+        class="lg:mt-[100px] mt-[50px] flex flex-col items-center gap-16 w-full"
+      >
+        <article
+          class="flex lg:justify-between w-full lg:flex-row flex-col gap-4"
+        >
+          <span
+            class="uppercase lg:w-[774px] lg:text-[36px] text-[24px] text-center lg:text-left"
+            >Чтобы поддержать Международный васюкинский турнир посетите лекцию
+            на тему:<b class="text-[#F54932]">«Плодотворная дебютная идея»</b>
+          </span>
+          <img src="./images/chessPlayers.png" alt="" />
+        </article>
+        <article class="flex lg:justify-between w-full">
+          <img src="./images/chessPrices.png" alt="" class="lg:block hidden" />
+          <div class="flex flex-col gap-[60px]">
+            <div
+              class="uppercase lg:w-[774px] lg:text-[36px] text-[28px] w-full lg:text-left"
+            >
+              <span class="w-full"
+                >и Сеанс
+                <b class="text-[#F54932]"
+                  >одновременной игры в шахматы на 160 досках</b
+                >
+                гроссмейстера О. Бендера</span
+              >
+            </div>
+            <table
+              class="table-auto border-collapse lg:w-[704px] text-left font-[Golos_Text] text-[20px]"
+            >
+              <tr class="border-b-2 border-[#D0D0D0]">
+                <td class="py-4 text-[#313131]">Место проведения:</td>
+                <td class="py-4 border-l-2 border-[#D0D0D0] px-2 font-bold">
+                  Клуб «Картонажник»
+                </td>
+              </tr>
+              <tr class="border-b-2 border-[#D0D0D0]">
+                <td class="py-4 text-[#313131]">Дата и время мероприятия:</td>
+                <td class="py-4 border-l-2 border-[#D0D0D0] px-2 font-bold">
+                  22 июня 1927 г. в 18:00
+                </td>
+              </tr>
+              <tr class="border-b-2 border-[#D0D0D0]">
+                <td class="py-4 text-[#313131]">Стоимость входных билетов:</td>
+                <td class="py-4 border-l-2 border-[#D0D0D0] px-2 font-bold">
+                  20 коп.
+                </td>
+              </tr>
+              <tr class="border-b-2 border-[#D0D0D0]">
+                <td class="py-4 text-[#313131]">Плата за игру:</td>
+                <td class="py-4 border-l-2 border-[#D0D0D0] px-2 font-bold">
+                  50 коп.
+                </td>
+              </tr>
+              <tr class="">
+                <td class="py-4 text-[#313131]">Взнос на телеграммы:</td>
+                <td class="py-4 border-l-2 border-[#D0D0D0] px-2 font-bold">
+                  <span class="relative"
+                    >100 руб.
+                    <hr
+                      class="absolute w-[80%] top-1/2 border-[#F54932] border-1"
+                  /></span>
+                  21 руб. 16 коп.
+                </td>
+              </tr>
+            </table>
+            <span class="font-[Golos_Text] text-[20px] text-[#3057A2]"
+              >По всем вопросам обращаться в администрацию к К. Михельсону</span
+            >
+          </div>
+        </article>
+      </section>
+      <section class="lg:mt-[200px] mt-[50px] flex flex-col gap-[54px]">
+        <div class="w-full flex relative">
+          <span
+            class="uppercase w-full lg:text-left text-center lg:text-[54px] text-[38px]"
+            >Этапы преображения <br />Васюков</span
+          >
+          <span
+            class="font-[Golos_Text] text-[20px] text-[#3057A2] absolute bottom-4 h-fit w-fit left-72 lg:block hidden"
+            >Будущие источники <br />обогащения васюкинцев</span
+          >
+        </div>
+        <div
+          class="grid__paper grid lg:grid-cols-3 lg:overflow-hidden overflow-y-scroll gap-5 text-center w-full font-[Golos_Text] text-[20px]"
+        >
+          <div class="paper bg-gray-200 p-5 lg:h-[112px] flex gap-4">
+            <div
+              class="bg-white flex justify-center items-center rounded-full w-9 h-9 shrink-0"
+            >
+              <span class="leading-none text-[20px] font-semibold">1</span>
+            </div>
+            <p class="text-left w-[300px] h-fit font-medium leading-6">
+              Строительство железнодорожной магистрали Москва-Васюки
+            </p>
+          </div>
+          <div class="paper bg-gray-200 p-5 lg:h-[112px] flex gap-4">
+            <div
+              class="bg-white flex justify-center items-center rounded-full w-9 h-9 shrink-0"
+            >
+              <span class="leading-none text-[20px] font-semibold">2</span>
+            </div>
+            <p class="text-left leading-6 w-[299px] h-fit font-medium">
+              Открытие фешенебельной гостиницы «Проходная пешка» и других
+              небоскрёбов
+            </p>
+          </div>
+          <div class="paper bg-gray-200 p-5 row-span-2 lg:h-[244px] flex gap-4">
+            <div
+              class="bg-white flex justify-center items-center rounded-full w-9 h-9 shrink-0"
+            >
+              <span class="leading-none text-[20px] font-semibold">3</span>
+            </div>
+            <p class="text-left leading-6 w-[302px] h-fit font-medium">
+              Поднятие сельского хозяйства в радиусе на тысячу километров:
+              производство овощей, фруктов, икры, шоколадных конфет
+            </p>
+          </div>
+          <div class="paper bg-gray-200 p-5 lg:h-[112px] flex gap-4">
+            <div
+              class="bg-white flex justify-center items-center rounded-full w-9 h-9 shrink-0"
+            >
+              <span class="leading-none text-[20px] font-semibold">4</span>
+            </div>
+            <p class="text-left leading-6 w-[240px] h-fit font-medium">
+              Строительство дворца для турнира
+            </p>
+          </div>
+          <div class="paper bg-gray-200 p-5 lg:h-[112px] flex gap-4">
+            <div
+              class="bg-white flex justify-center items-center rounded-full w-9 h-9 shrink-0"
+            >
+              <span class="leading-none text-[20px] font-semibold">5</span>
+            </div>
+            <p class="text-left leading-6 w-[240px] h-fit font-medium">
+              Размещение гаражей для гостевого автотранспорта
+            </p>
+          </div>
+
+          <div
+            class="paper bg-gray-200 p-5 lg:h-[136px] flex gap-4 lg:col-span-1 col-span-2"
+          >
+            <div
+              class="bg-white flex justify-center items-center rounded-full w-9 h-9 shrink-0"
+            >
+              <span class="leading-none text-[20px] font-semibold">6</span>
+            </div>
+            <p class="text-left leading-6 w-[302px] h-fit font-medium">
+              Постройка сверхмощной радиостанции для передачи всему миру
+              сенсационных результатов
+            </p>
+          </div>
+          <div
+            class="paper bg-gray-200 p-5 col-span-2 lg:h-[136px] flex gap-6 relative"
+          >
+            <div
+              class="bg-white w-9 h-9 flex justify-center items-center rounded-full"
+            >
+              <span class="leading-none text-[20px] font-semibold">7</span>
+            </div>
+            <p class="text-left leading-6 w-[446px] h-fit font-medium">
+              Создание аэропорта «Большие Васюки» с регулярным отправлением
+              почтовых самолётов и дирижаблей во все концы света, включая
+              Лос-Анжелос и Мельбурн
+            </p>
+            <img
+              src="./images/plane.png"
+              alt=""
+              class="h-auto w-[376px] absolute bottom-[18px] right-0 -rotate-[12px] lg:block hidden"
+            />
+          </div>
+        </div>
+      </section>
+      <section
+        class="lg:mt-[200px] mt-[50px] flex flex-col lg:gap-[60px] gap-3"
+      >
+        <div
+          class="w-full flex lg:flex-row flex-col items-center lg:gap-0 gap-3"
+        >
+          <span
+            class="uppercase w-full lg:text-left text-center lg:text-[54px] text-[38px]"
+            >Участники турнира</span
+          >
+          <div class="gap-4 items-center lg:flex hidden">
+            <button
+              class="btn__left bg-[#D6D6D6] transition-all w-11 h-11 flex items-center justify-center rounded-full cursor-pointer"
+              onclick="scrollCarousel(-1)"
+            >
+              <img src="images/arrow.svg" alt="" class="w-[14px] mr-1" />
+            </button>
+            <div class="flex gap-1 w-8 text-[#313131] font-[Golos_Text]">
+              <span class="counter">0</span>
+              <span class="opacity-60">/</span>
+              <span class="opacity-60">6</span>
+            </div>
+            <button
+              class="btn__right bg-[#313131] hover:bg-[#FBCE51] transition-all w-11 h-11 flex items-center justify-center rounded-full cursor-pointer"
+              onclick="scrollCarousel(1)"
+            >
+              <img
+                src="images/arrow.svg"
+                alt=""
+                class="w-[14px] rotate-180 ml-1"
+              />
+            </button>
+          </div>
+          <div class="items-center lg:hidden flex w-full">
+            <img src="images/arrowBlack.svg" alt="" class="mr-1" />
+            <hr class="w-full border-1 border-[#868686]" />
+            <img src="images/arrowBlack.svg" alt="" class="rotate-180 ml-1" />
+          </div>
+        </div>
+        <div
+          class="carousel flex overflow-x-auto gap-5 font-[Golos_Text] px-5 snap-x snap-mandatory"
+        >
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+          <div
+            class="player flex flex-col gap-5 items-center justify-center shrink-0 lg:basis-1/3 basis-1/2"
+          >
+            <img src="./images/person.png" alt="" />
+            <div class="text-[#313131]">
+              <p class="text-[24px] font-semibold text-center">
+                Хозе-Рауль Капабланка
+              </p>
+              <p class="text-center text-[20px] opacity-60">
+                Чемпион мира по шахматам
+              </p>
+            </div>
+            <button class="border-[#3057A2] border-1 p-1 rounded-[62px]">
+              <span class="font-semibold text-[#3057A2]">Подробнее</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div
+      class="flex items-center bg-[#F54932] uppercase text-white overflow-hidden w-full p-3 mt-[140px]"
+    >
+      <div
+        class="marquee-content flex items-center text-[22px] gap-3 whitespace-nowrap"
+      >
+        <p>Дело помощи утопающим — дело рук самих утопающих!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Шахматы двигают вперёд не только культуру, но и экономику!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Лёд тронулся, господа присяжные заседатели!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Дело помощи утопающим — дело рук самих утопающих!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Шахматы двигают вперёд не только культуру, но и экономику!</p>
+        <div class="p-1 bg-white rounded-full"></div>
+        <p>Лёд тронулся, господа присяжные заседатели!</p>
+      </div>
+    </div>
+    <footer
+      class="bg-[#E9DED4] h-[150px] flex justify-center items-center px-[72px] font-[Golos_Text] w-full text-[#313131]"
+    >
+      <p>
+        Все персонажи, события и цитаты являются вымышленными и не принадлежат
+        создателям сайта. С подробностями можно познакомиться в главе XXXIV
+        романа Ильи Ильфа и Евгения Петрова «Двенадцать стульев».
+      </p>
+    </footer>
+    <script src="scripts/scroll.js"></script>
+    <script src="scripts/carousel.js"></script>
+  </body>
+</html>
